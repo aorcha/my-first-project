@@ -1,0 +1,12 @@
+# 编辑器配置
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 如果之后用 npm
+node_modules/
