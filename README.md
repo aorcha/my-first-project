@@ -1,7 +1,7 @@
-# This is my learning Project
+# This is my learning project
 
-I am learning! This is a web front-end practice.
+I am learning! This is a front-end web practice project.
 
 ## 4.14
 
-It is a index.html today!
+Today, I worked on `index.html`!
