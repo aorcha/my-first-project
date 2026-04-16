@@ -1,19 +1,19 @@
 :root {
     /* 背景色系：干净、柔和的白 */
-    --bg-primary: #fafafa;
+    --bg-primary: #eff1fe;
     --bg-surface: #ffffff;        /* 卡片/文章块背景 */
 
     /* 文字色系：深灰代替纯黑，更舒服 */
-    --text-primary: #1e1e1e;
-    --text-secondary: #4a4a4a;
+    --text-primary: #16262E;
+    --text-secondary: #2E4756;
     --text-muted: #6b6b6b;
 
     /* 强调色：一个温和的蓝色，也可以换成你喜欢的 */
-    --accent: #0066cc;
+    --accent: #3C7A89;
     --accent-hover: #004999;
 
     /* 边框和分割线 */
-    --border-light: #eaeaea;
+    --border-light: #DBC2CF;
 
     /* 圆角和阴影 */
     --radius-card: 12px;
@@ -140,4 +140,31 @@ img {
         gap: 1.5rem;
         flex-wrap: wrap;    /* 小屏幕允许换行 */
     }
+}
+
+/* ===== 暗色模式覆盖样式 ===== */
+body.dark-mode {
+    /* 👇 这里填一个深色背景，比如 #0f172a 或者 #1e1e2e */
+    background-color: #0f172a;  
+    
+    /* 👇 深色背景上的文字一般用浅灰色或白色，比如 #e2e8f0 */
+    color: #e2e8f0;             
+}
+
+/* 暗色模式下的卡片也需要变暗 */
+body.dark-mode .card {
+    background-color: #1e293b;  /* 比背景稍亮一点的深色 */
+    color: #e2e8f0;             /* 继承或重新指定文字颜色 */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5); /* 阴影加深 */
+}
+
+/* 暗色模式下的次要文字（日期、页脚）稍微调暗一点 */
+body.dark-mode .card-meta,
+body.dark-mode .site-footer {
+    color: #94a3b8;             /* 中灰色，在深色背景上可见 */
+}
+
+/* 可选：暗色模式下的强调色微调 */
+body.dark-mode a {
+    color: #f59e0b;             /* 保持强调色或稍微提亮 */
 }
